@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  
+  <link rel="stylesheet" href="test2.css" type="text/css"/>
+</head>
+
+<body>
+
+<header>
+    <div class="container nav">
+        <div class="logo">🌿 <strong>Gadly</strong></div>
+        <nav>
+            <a href="#">Menu</a>
+            <a href="#">About us</a>
+            <a href="#">Order</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+        <a href="#" class="btn-green">Book Now</a>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container hero-grid">
+        <div class="hero-text">
+            <span class="small-tag">Honest & Super</span>
+            <h1>Best Catering <br> Website</h1>
+            <p>Quality tasty food service. We provide best fresh and healthy food for your events, parties and corporate meetings.</p>
+            
+            <div class="hero-btns">
+                <a href="#" class="btn-green">Find our menu</a>
+                <a href="#" class="btn-white">Our Services</a>
+            </div>
+        </div>
+        
+        <div class="hero-img">
+            <<img src="pic 4.jpg" alt="food picture">
+        </div>
+    </div>
+    
+    <div class="social">
+        <span>f</span><span>t</span><span>i</span><span>in</span>
+    </div>
+</section>
+
+
+<section class="features container">
+    <div class="feature-grid">
+        <div class="f-card"><i>🏅</i><h4>While Blue with</h4><p>Fresh and tasty food for your special events.</p></div>
+        <div class="f-card"><i>👨‍🍳</i><h4>Free Runner</h4><p>Our team delivers food on time to your place.</p></div>
+        <div class="f-card"><i>💎</i><h4>Mortecour Whild</h4><p>We maintain best quality and hygiene standards.</p></div>
+        <div class="f-card"><i>🚚</i><h4>Seep Yre</h4><p>Fast delivery service for all your catering needs.</p></div>
+        <div class="f-card"><i>🍽️</i><h4>While New Plator</h4><p>Custom menus for all types of occasions.</p></div>
+        <div class="f-card"><i>🔍</i><h4>Amary Stay</h4><p>24/7 customer support and service.</p></div>
+        <div class="f-card"><i>📦</i><h4>Fluel Akroadirady</h4><p>Affordable packages for large gatherings.</p></div>
+        <div class="f-card"><i>🏆</i><h4>Folorcions</h4><p>Award winning catering service in the city.</p></div>
+    </div>
+</section>
+
+
+<section class="feedback container">
+    <h2 class="center">Taly Feedback</h2>
+    <div class="feedback-grid">
+        <div class="fb-card">
+            <img src="pic 3.jpg" alt="pic 3.jpg">
+            <h4>Htlgin Fssig yeas</h4>
+            <p>Lorem ipsum dolor sit amet consectetur.</p>
+        </div>
+        
+       
+        <div class="fb-card">
+            <img src="pic 2.jpg" alt="pic 2.jpg">
+            <h4>While Ivhe to can lies</h4>
+            <p>Lorem ipsum dolor sit amet consectetur.</p>
+        </div>
+        <div class="fb-card">
+            <img src="pic 1.jpg" alt="pic 1.jpg">
+            <h4>Dergam fdetts</h4>
+            <p>Lorem ipsum dolor sit amet consectetur.</p>
+        </div>
+    </div>
+</section>
+
+
+<section class="cta container">
+    <div class="cta-text">
+        <h2>Fivius will affigen on <br> parfi-step lioe.</h2>
+        <p>We provide healthy and tasty food for your family, friends and corporate events with love and quality ingredients.</p>
+        <a href="#" class="btn-white border">Learn More</a>
+    </div>
+    <div class="cta-img">
+        <img src="pic .jpgalt="Sandwich">
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Gadly Catering | Port Harcourt, Nigeria</p>
+</footer>
+
+</body>
+</html>
+</body>
+
+</html>
